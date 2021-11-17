@@ -1,4 +1,6 @@
-Mapping locks will serve to make sure that various individuals who wish to contribute to the crowdmap can do so without treading on anyone else's toes. In short, you'll simply ask to be the one who maps a given area, and it'll be listed here so that people who are looking to contribute know whether or not an area is being actively mapped or not. Please also join the [Discord](https://discord.gg/PPUNnc3) so questions and communication can be done more easily.
+Mapping locks will serve to make sure that various individuals who wish to contribute to the crowdmap can do so without treading on anyone else's toes. In short, when someone is working on an area - listed below - the map will be 'locked'. It is not recommended that you map new areas while the map is locked, as you'll always want to be mapping with the latest version. Please also join the [Discord](https://discord.gg/PPUNnc3) so questions and communication can be done more easily.
+
+To keep the process efficient, please do not commit to mapping if you cannot finish in a timely manner.
 
 Rules
 -----
