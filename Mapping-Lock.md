@@ -1,4 +1,4 @@
-Since there has been some confusion about who is currently mapping which region and maps are not mergeable at the moment, this page serves as an attempt to coordinate the mapping efforts. Please also join the [Discord](https://discord.gg/PPUNnc3) so questions and communication can be done more easily.
+Mapping locks will serve to make sure that various individuals who wish to contribute to the crowdmap can do so without treading on anyone else's toes. In short, you'll simply ask to be the one who maps a given area, and it'll be listed here so that people who are looking to contribute know whether or not an area is being actively mapped or not. Please also join the [Discord](https://discord.gg/PPUNnc3) so questions and communication can be done more easily.
 
 Rules
 -----
