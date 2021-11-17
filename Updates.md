@@ -12,11 +12,11 @@ Not much is needed to upload a changed map to use for everyone. You will need:
 
 You certainly have the first two. To get a Github account, simply sign up with the button at the top right:
 
-![Sign up here](images/signup_button.png)
+![Sign up here](https://github.com/IRE-Mudlet-Mapping/AchaeaCrowdmap/wiki/images/signup_button.png)
 
 To create your fork, go to https://github.com/Asteria-UI/AsteriaCrowdmap and click on the `Fork` button at the top right:
 
-![Location of the fork button](images/fork_button.png)
+![Location of the fork button](https://github.com/IRE-Mudlet-Mapping/AchaeaCrowdmap/wiki/images/fork_button.png)
 
 Note the URL to your copy of the repository, we will need it later. It should have the form of `https://github.com/<username>/AsteriaCrowdmap` with `<username>` being replaced by your github user name.
 
@@ -51,7 +51,7 @@ After you have your map files, log into your github account (if you haven't done
 
 Press the `Upload files` button right above the file listing:
 
-![Location of the upload files button](images/upload_files.png)
+![Location of the upload files button](https://github.com/IRE-Mudlet-Mapping/AchaeaCrowdmap/wiki/images/upload_files.png)
 
 There are four files that need to be uploaded/changed:
 1. The binary map file
@@ -61,4 +61,4 @@ There are four files that need to be uploaded/changed:
 
 Once you have completed these four changes you can commit your pull request to the main branch.
 
-![Create new branch ticked](images/commit_changes.png)
+![Create new branch ticked](https://github.com/IRE-Mudlet-Mapping/AchaeaCrowdmap/wiki/images/commit_changes.png)
