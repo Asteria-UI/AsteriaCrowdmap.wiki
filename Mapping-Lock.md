@@ -33,4 +33,4 @@ The current individuals overseeing these rules and who are open for complaints.
 |In-game name | GitHub alias |
 |-------------|--------------|
 |Drud/Durd    |[ASUI](https://github.com/Asteria-UI)|
-|Morquin      |[MorquinDelvar](https://github.com/MorquinDevlar)|
+|Morquin      |[MorquinDevlar](https://github.com/MorquinDevlar)|
